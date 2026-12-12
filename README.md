@@ -45,7 +45,7 @@
 
 ### `03` // Telemetry Dashboard
 
-<p align="center">
+<p align="left">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Komodomo&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats" />
   <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Komodomo&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
