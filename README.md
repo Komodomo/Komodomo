@@ -21,7 +21,7 @@
 | | >_        | |   Major   : Informatics Engineering
 | |           | |   Campus  : Telkom University Surabaya
 | |___________| |   Focus   : -
-|_______________|   Stack   : TypeScript, PHP, Dart, JS, Go
+|_______________|   Stack   : TypeScript, Go, PHP, Dart
    _|_______|_      Fuel    : Eat, music, sleep :p
 ```
 
@@ -29,15 +29,15 @@
 
 ```text
 ~/komodomo/stack
-├── frontend/   Next.js, TypeScript, JavaScript, Tailwind CSS, HTML/CSS
+├── frontend/   Next.js, TypeScript, Tailwind CSS
 ├── backend/    Golang, Laravel, PHP, MySQL, Supabase, Firebase
 ├── mobile/     Flutter
-└── tooling/    GitHub, VS Code, Figma
+└── tooling/    Git, Figma
 ```
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img height="38" src="https://skillicons.dev/icons?i=html,css,javascript,typescript,tailwindcss,nextjs,go,php,laravel,mysql,supabase,flutter,firebase,github,figma,vscode&theme=dark&perline=16" alt="Tech Stack" />
+    <img height="38" src="https://skillicons.dev/icons?i=nextjs,typescript,tailwindcss,go,php,laravel,mysql,supabase,firebase,flutter,git,figma&theme=dark&perline=12" alt="Tech Stack" />
   </a>
 </p>
 
